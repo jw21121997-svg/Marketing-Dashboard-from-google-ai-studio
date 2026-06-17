@@ -1,0 +1,6 @@
+{
+  "name": "AdIntel Marketing Dashboard",
+  "description": "An all-in-one performance marketing dashboard connecting Meta Ads, Google Ads, LinkedIn Ads, GA4, and GTM with a server-side Gemini AI optimization assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
